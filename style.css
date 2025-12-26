@@ -1,0 +1,250 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+}
+
+.main{
+  width: 100%;
+  background-image: url(1.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 109vh;
+
+}
+
+.navbar{
+  width: 1200px;
+  height: 75px;
+  margin: auto;
+}
+.icon{
+  width: 200px;
+  float: left;
+  height: 70px;
+}
+
+.logo{
+  color: orange;
+  background-color: rgba(0, 0, 0, 0.048);
+  font-size: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left:10px ;
+  float: left;
+  padding-top: 20px;
+  
+}
+
+.menu{
+  width: 400px;
+  height: 70px;
+  float: left;
+}
+
+ul{
+  float: left;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul li{
+  list-style: none;
+  margin-top: 30px;
+  margin-left: 70px;
+  font-size: 18px;
+}
+
+ul li a{
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+ul li a:hover{
+  color: aqua;
+}
+
+.search{
+  padding-left:400px;
+  padding-top: 25px;
+  display:flex;
+}
+.src{
+  width: 250px;
+  height: 35px;
+  background: transparent;
+  font-size: 16px;
+  color:white;
+ border: 2px solid rgba(255, 166, 0, 0.311);
+  padding-top: 15px; 
+  padding-bottom: 10px;
+  border-radius: 5px;
+ 
+
+}
+
+.btn{
+  background-color: orange;
+  width: 80px;
+  height: 35px;
+  border: 2px solid orange;
+  border-radius: 5px;
+  color: rgba(255, 255, 255, 0.692);
+  font-size: 16px;
+  justify-content: center;
+}
+.btn:hover{
+  background-color: rgba(255, 166, 0, 0.331);
+}
+
+.content{
+  width: 1200px;
+  height: auto;
+  margin: auto;
+  position: relative;
+  color: white;
+}
+
+.content .par{
+  padding-left: 10px;
+  padding-bottom: 20px;
+  line-height: 30px;
+  letter-spacing: 1.2px;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.content h1{
+  font-family: 'Times New Roman', Times, serif; 
+  font-size: 50px;
+  padding-left: 10px;
+  margin-top: 100px;
+  letter-spacing: 2px;
+}
+
+.content .btno{
+  background-color: orange;
+  width: 140px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 8px;
+}
+.content .btno a{
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+
+}
+
+.btno:hover{
+  background-color: aqua;
+  cursor: pointer;
+}
+
+.content span{
+  color: orange;
+}
+
+.form{
+   width: 220px;
+   height: 380px;
+   background: linear-gradient(to top, rgba(0, 0, 0, 0.811)50%, rgba(0, 0, 0, 0.5)50%);
+   position: absolute;
+   top: 20px;
+   left: 950px;
+   border-radius: 15px;
+   padding: 25px;
+   
+}
+
+.form h2 {
+  width: 200px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  background-color: white;
+  color: orange;
+  border-radius: 5px;
+  margin: 2px;
+  text-align: center;
+  padding: 4px;
+  
+}
+
+.form input{
+  width: 230px;
+  height: 35px;
+  background-color: transparent;
+  border-right: none;
+  border-top: none;
+  border-bottom: 1px solid orange;
+  border-left: none;
+  margin-top: 30px;
+  letter-spacing: 1px;
+  font-size: 15px;
+  font-family: sans-serif;
+  color: white;
+
+}
+
+.form input:focus{
+  outline: none;
+
+}
+
+::placeholder{
+  color: white;
+}
+
+.btnn{
+  margin-top: 20px;
+  width: 220px;
+  height: 35px;
+  font-size: 20px;
+  background-color: orange;
+  border: none;
+  border-radius: 10px;
+  color: black;
+  transition: 0.3s;
+}
+
+.btnn:hover{
+  background-color: white;
+  cursor: pointer;
+}
+
+.form .link{
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.form .link a{
+  text-decoration: none;
+  color: orange;
+}
+
+.form .lio{
+  text-align: center;
+  margin-top: 20px;
+}
+
+.icon a{ 
+  text-decoration: none;
+  color: white;
+}
+
+.icon ion-icon{
+  font-size: 30px;
+  padding-left: 6px;
+  padding-top: 15px;
+  transition: 0.3s;
+}
+
+.icon ion-icon:hover{
+  color:aqua;
+}
